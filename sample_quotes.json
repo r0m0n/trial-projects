@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Supplier A",
+    "quoted_unit_price": 1000,
+    "currency": "USD",
+    "incoterm": "EXW",
+    "moq": 120,
+    "lead_time_days": 45,
+    "quality_score": 4.2,
+    "on_time_score": 4.1,
+    "payment_discount_pct": 2.0,
+    "payment_days_saved": 20,
+    "includes_commissioning": false,
+    "includes_training": false,
+    "includes_extended_warranty": true,
+    "includes_spares": false,
+    "includes_packaging": true,
+    "origin_country": "CN",
+    "hs_code": "8479.89",
+    "fta_eligible": false,
+    "anti_dumping_duty_pct": 5.0,
+    "additional_costs": {
+      "inland_freight": 20,
+      "export_handling": 10,
+      "main_carriage": 60,
+      "customs_duty": 30,
+      "customs_handling": 8,
+      "insurance": 6,
+      "destination_freight": 10,
+      "duty_pct": 4.5
+    }
+  },
+  {
+    "name": "Supplier B",
+    "quoted_unit_price": 1130,
+    "currency": "EUR",
+    "incoterm": "FCA",
+    "moq": 80,
+    "lead_time_days": 38,
+    "quality_score": 4.6,
+    "on_time_score": 4.5,
+    "payment_discount_pct": 1.0,
+    "payment_days_saved": 10,
+    "origin_country": "DE",
+    "hs_code": "8479.89",
+    "fta_eligible": true,
+    "anti_dumping_duty_pct": 0.0,
+    "additional_costs": {
+      "freight_to_destination": 40,
+      "insurance": 5,
+      "duty_pct": 2.0,
+      "fta_reduction_pct": 2.0
+    }
+  },
+  {
+    "name": "Supplier C",
+    "quoted_unit_price": 1250,
+    "currency": "USD",
+    "incoterm": "DDP",
+    "moq": 100,
+    "lead_time_days": 50,
+    "quality_score": 4.8,
+    "on_time_score": 4.7,
+    "payment_discount_pct": 1.5,
+    "payment_days_saved": 30,
+    "origin_country": "US",
+    "hs_code": "8479.89",
+    "fta_eligible": false,
+    "anti_dumping_duty_pct": 0.0,
+    "additional_costs": {}
+  }
+]

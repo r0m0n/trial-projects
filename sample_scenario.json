@@ -1,0 +1,25 @@
+{
+  "required_quantity": 100,
+  "destination": "Plant A",
+  "exchange_rates": {
+    "USD": 1.0,
+    "EUR": 1.1
+  },
+  "exchange_rate_source": "ECB",
+  "exchange_rate_date": "2026-01-01",
+  "volatility_buffer_pct": 2.0,
+  "scope_additions_per_unit": {
+    "commissioning": 30,
+    "training": 20,
+    "extended_warranty": 15,
+    "spares": 18,
+    "packaging": 10
+  },
+  "weights": {
+    "price": 0.4,
+    "delivery": 0.2,
+    "quality": 0.25,
+    "reliability": 0.15
+  },
+  "wacc_pct": 12.0
+}

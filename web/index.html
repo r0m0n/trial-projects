@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RFQ Comparison Matrix Validator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>RFQ Comparison Matrix Validator</h1>
+      <p>Type 5 validation workflow: normalize quotes, score fairly, rank suppliers.</p>
+    </div>
+    <button id="loadSampleBtn" class="secondary">Load sample data</button>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>Supplier Quotes (JSON)</h2>
+      <p class="help">Paste an array of supplier quote objects.</p>
+      <textarea id="quotesJson" spellcheck="false"></textarea>
+    </section>
+
+    <section class="panel">
+      <h2>Scenario (JSON)</h2>
+      <p class="help">Set quantity, FX data, scope additions, weights, and WACC.</p>
+      <textarea id="scenarioJson" spellcheck="false"></textarea>
+      <div class="actions">
+        <button id="runBtn">Run validation</button>
+      </div>
+    </section>
+
+    <section class="panel full">
+      <h2>Results</h2>
+      <div id="errorBox" class="error hidden"></div>
+      <div id="meta"></div>
+      <div id="resultsTableWrap"></div>
+      <h3>Warnings</h3>
+      <ul id="warnings"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
