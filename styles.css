@@ -1,0 +1,137 @@
+:root {
+  color-scheme: dark;
+  --bg: #101218;
+  --panel: #1a2030;
+  --accent: #61dafb;
+  --text: #edf0f5;
+  --warn: #ffb86c;
+  --danger: #ff5f56;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(160deg, #0d111a 0%, #101929 45%, #142338 100%);
+  color: var(--text);
+}
+
+header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+h1,
+h2 {
+  margin: 0 0 0.5rem 0;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.panel {
+  background: rgba(24, 30, 45, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(140px, 1fr));
+  gap: 0.75rem;
+}
+
+.metric {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 10px;
+  padding: 0.65rem;
+}
+
+.metric span {
+  display: block;
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+.metric strong {
+  font-size: 1.1rem;
+}
+
+.status {
+  margin-bottom: 0.75rem;
+  padding: 0.6rem 0.8rem;
+  border-left: 4px solid var(--accent);
+  background: rgba(97, 218, 251, 0.1);
+  border-radius: 8px;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+label {
+  display: grid;
+  gap: 0.3rem;
+  font-size: 0.92rem;
+}
+
+input,
+select,
+button {
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 0.55rem;
+  background: #121826;
+  color: var(--text);
+}
+
+button {
+  background: #1f4e6a;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button.secondary {
+  background: #3c2a4d;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.log {
+  max-height: 240px;
+  overflow-y: auto;
+  padding-left: 1.2rem;
+  margin: 0;
+}
+
+.log li {
+  margin-bottom: 0.4rem;
+}
+
+.warn {
+  color: var(--warn);
+}
+
+.danger {
+  color: var(--danger);
+}
+
+#supplyCanvas {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: #101623;
+}

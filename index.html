@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Supply Chain Simulator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Supply Chain Simulator</h1>
+      <p>Steuere Produktion, Lager und Transport unter Unsicherheit.</p>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <h2>Dashboard</h2>
+        <div id="status" class="status"></div>
+        <div class="metrics-grid" id="metrics"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Lieferketten-Diagramm</h2>
+        <canvas id="supplyCanvas" width="700" height="240"></canvas>
+      </section>
+
+      <section class="panel">
+        <h2>Entscheidungen</h2>
+        <form id="decisionForm" class="form-grid">
+          <label>
+            Produktionsmenge
+            <input type="number" id="productionQty" min="0" max="500" value="80" required />
+          </label>
+          <label>
+            Kapazitätserweiterung
+            <input type="number" id="capacityExpansion" min="0" max="100" value="0" required />
+          </label>
+          <label>
+            Bestellmenge Lieferant
+            <input type="number" id="supplierOrder" min="0" max="500" value="80" required />
+          </label>
+          <label>
+            Sicherheitsbestand
+            <input type="number" id="safetyStock" min="0" max="300" value="40" required />
+          </label>
+          <label>
+            Lagerkapazität
+            <input type="number" id="warehouseCapacity" min="100" max="1500" value="600" required />
+          </label>
+          <label>
+            Transportmodus
+            <select id="transportMode">
+              <option value="slow">Langsam/Günstig</option>
+              <option value="fast">Schnell/Teuer</option>
+            </select>
+          </label>
+          <button type="submit" id="nextTurnBtn">Nächste Runde simulieren</button>
+          <button type="button" id="restartBtn" class="secondary">Neu starten</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <h2>Rundenprotokoll</h2>
+        <ul id="log" class="log"></ul>
+      </section>
+
+      <section class="panel">
+        <h2>Highscore</h2>
+        <ol id="highscore"></ol>
+      </section>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
